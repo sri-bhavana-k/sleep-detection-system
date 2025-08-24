@@ -1,0 +1,6 @@
+opencv-python
+pyttsx3
+twilio
+SpeechRecognition
+pyaudio
+python-dotenv
